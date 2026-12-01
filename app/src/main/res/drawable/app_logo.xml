@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft Drop Shadow Under Shopping Bag -->
+    <path
+        android:pathData="M27,82.5 C37,88.5 71,88.5 81,82.5 C73,90.5 35,90.5 27,82.5 Z"
+        android:fillColor="#30000000" />
+
+    <!-- Shopping Bag Handle Shadow -->
+    <path
+        android:pathData="M44,37 V31 C44,24 64,24 64,31 V37"
+        android:strokeWidth="5"
+        android:strokeColor="#20000000"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Shopping Bag Handle (Vibrant Orange-Coral Gradient Arc) -->
+    <path
+        android:pathData="M44,36.5 V30.5 C44,23.5 64,23.5 64,30.5 V36.5"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="44"
+                android:startY="23.5"
+                android:endX="64"
+                android:endY="36.5"
+                android:type="linear">
+                <item android:color="#FF3D00" android:offset="0.0" />
+                <item android:color="#FF9100" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Left 3D Side Shadow Facet of Shopping Bag -->
+    <path
+        android:pathData="M31.2,41.9 L35.2,77.9 C35.6,80.8 38,83 40.9,83 H36 C33.1,83 30.7,80.8 30.3,77.9 L26.3,41.9 C25.9,39.1 28.2,37 31,37 H36 Z"
+        android:fillColor="#D8E2F0" />
+
+    <!-- Main Shopping Bag Body (Crisp Modern White Fill with Soft Elevation Gradient) -->
+    <path
+        android:pathData="M36,37 H72 C74.8,37 77.1,39.1 76.7,41.9 L72.7,77.9 C72.3,80.8 69.9,83 67,83 H41 C38.1,83 35.7,80.8 35.3,77.9 L31.3,41.9 C30.9,39.1 33.2,37 36,37 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="37"
+                android:endX="54"
+                android:endY="83"
+                android:type="linear">
+                <item android:color="#FFFFFF" android:offset="0.0" />
+                <item android:color="#EFF4FA" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Top Rim Fold Highlight -->
+    <path
+        android:pathData="M36,37 H72 L71.2,40.5 H36.8 Z"
+        android:fillColor="#E2ECF7" />
+
+    <!-- BOLD LETTER 'S' LOGO EMBLEM (Vibrant Orange/Coral Gradient) -->
+    <path android:pathData="M63,50.5 H58.5 C58.5,47.8 57,46 53.5,46 C50.5,46 48,47.5 48,49.8 C48,52.2 50,53.5 54,54.5 L56,55 C62.5,56.5 66,59 66,64 C66,70 61,74.5 52.5,74.5 C44,74.5 38.5,70 38.5,63.5 H44 C44,67 47,69.5 52.5,69.5 C57.5,69.5 60.5,67 60.5,64 C60.5,61.2 58.5,59.8 54.5,58.8 L52.5,58.3 C47,57 44,55 44,51 C44,47 47.5,44.5 53.5,44.5 C59,44.5 63,46.5 63,50.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="38.5"
+                android:startY="44.5"
+                android:endX="66"
+                android:endY="74.5"
+                android:type="linear">
+                <item android:color="#FF3B00" android:offset="0.0" />
+                <item android:color="#FF6D00" android:offset="0.5" />
+                <item android:color="#FFA000" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Dynamic "Chop" Speed Slash Cut Accent -->
+    <path
+        android:pathData="M35,62.5 L73,50.5"
+        android:strokeWidth="2.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M35,62.5 L73,50.5"
+        android:strokeWidth="1.0"
+        android:strokeColor="#1A56DB"
+        android:strokeLineCap="round" />
+
+    <!-- Four-Point Sparkle / Star Emblem at Top-Right of Shopping Bag -->
+    <path
+        android:pathData="M76,27 L77.5,30.5 L81,32 L77.5,33.5 L76,37 L74.5,33.5 L71,32 L74.5,30.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="71"
+                android:startY="27"
+                android:endX="81"
+                android:endY="37"
+                android:type="linear">
+                <item android:color="#FFD600" android:offset="0.0" />
+                <item android:color="#FF6D00" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

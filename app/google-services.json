@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "350382049569",
+    "project_id": "shopppchop",
+    "storage_bucket": "shopppchop.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:350382049569:android:76fbb9411eca0684701660",
+        "android_client_info": {
+          "package_name": "com.example.shopppchop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTmfri0aXMwwq0t5Yq1HzYPvi9t01Tdqg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

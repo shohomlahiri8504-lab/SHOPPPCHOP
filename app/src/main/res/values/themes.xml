@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.SHOPPPCHOP" parent="Theme.MaterialComponents.Light" />
+</resources>
